@@ -1,0 +1,13 @@
+.kotak {
+  width: 27px;
+  height: 18px;
+  border-radius: 5px;
+  display: inline-block;
+  margin-right: 10px;
+  vertical-align: middle;
+}
+
+.rata-pinggir {
+  text-align: justify;
+  padding-right: 3px;
+}
